@@ -1,2 +1,2 @@
-### HOLA MI nombre es Daniel Estiven Gonzalez Garcia
+###Daniel Estiven Gonzalez Garcia
 
